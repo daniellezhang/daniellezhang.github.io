@@ -1,0 +1,15 @@
+title: Danielle Zhang
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+defaults:
+  - scope:
+      path: "posts"
+    values:
+      layout: default
+      is_post: true
+exclude:
+  - README.md
+  - .copilot
+optional_front_matter:
+  remove_originals: true

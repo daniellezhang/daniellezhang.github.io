@@ -1,0 +1,11 @@
+---
+layout: default
+title: Blog
+---
+<h2>Blog</h2>
+<ul class="post-list">
+  {% assign posts = site.pages | where_exp: "p", "p.path contains 'posts/'" | sort: "name" | reverse %}
+  {% for post in posts %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Danielle Zhang{% if page.title %}/{{ page.title }}{% endif %}</title>
+  <link rel="stylesheet" type="text/css" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+<section id="top">
+  <h1>Danielle Zhang 张柳馨</h1>
+  <ul>
+    <li>
+      <a id="link" href="{{ '/index.html' | relative_url }}">Home</a>
+    </li>
+    <li>
+      <a id="link" href="{{ '/about.html' | relative_url }}">About</a>
+    </li>
+    <li>
+      <a id="link" href="{{ '/blog.html' | relative_url }}">Blog</a>
+    </li>
+    <li>
+      <a id="link" href="https://github.com/daniellezhang">GitHub</a>
+    </li>
+    <li>
+      <a id="link" href="https://medium.com/@danielle_lx_zhang">Medium</a>
+    </li>
+  </ul>
+  <br>
+  <br>
+</section>
+<section id="{% if page.is_post %}post{% else %}blog{% endif %}">
+{{ content }}
+</section>
+</body>
+</html>
